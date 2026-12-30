@@ -1,0 +1,129 @@
+{
+ "beats": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "end": 4.0
+  },
+  {
+   "id": "problem",
+   "start": 4.0,
+   "end": 6.5
+  },
+  {
+   "id": "turn",
+   "start": 6.5,
+   "end": 10.0
+  },
+  {
+   "id": "claims",
+   "start": 10.0,
+   "end": 18.0
+  },
+  {
+   "id": "show",
+   "start": 18.0,
+   "end": 22.0
+  },
+  {
+   "id": "change",
+   "start": 22.0,
+   "end": 26.0
+  },
+  {
+   "id": "detail",
+   "start": 26.0,
+   "end": 30.0
+  },
+  {
+   "id": "ask",
+   "start": 30.0,
+   "end": 33.0
+  },
+  {
+   "id": "proof",
+   "start": 33.0,
+   "end": 40.0
+  },
+  {
+   "id": "recap",
+   "start": 40.0,
+   "end": 45.0
+  },
+  {
+   "id": "signoff",
+   "start": 45.0,
+   "end": 48.0
+  },
+  {
+   "id": "close",
+   "start": 48.0,
+   "end": 52.0
+  }
+ ],
+ "lines": [],
+ "clips": [],
+ "voice": false,
+ "total": 52.0,
+ "music": {
+  "_note": "Beat map (beatmap.py). 120 BPM: a bar is 2 s. intro = open; build = problem + turn (the drop lands on bar 5 inside the turn); drop = claims + the product heroes; breakdown = the ask + proof; drop2 = recap + sign-off; outro = the logo on the final hit. make_music.py --arrange builds the bed on demand.",
+  "bpm": 120,
+  "offset": 0.0,
+  "beats_per_bar": 4,
+  "mood": "bright-pluck",
+  "sections": [
+   {
+    "name": "intro",
+    "bars": 2,
+    "kind": "intro",
+    "start": 0.0,
+    "bar1": 1.0,
+    "end": 4.0
+   },
+   {
+    "name": "build",
+    "bars": 2,
+    "kind": "build",
+    "start": 4.0,
+    "bar1": 3.0,
+    "end": 8.0
+   },
+   {
+    "name": "drop",
+    "bars": 11,
+    "kind": "drop",
+    "start": 8.0,
+    "bar1": 5.0,
+    "end": 30.0
+   },
+   {
+    "name": "breakdown",
+    "bars": 5,
+    "kind": "breakdown",
+    "start": 30.0,
+    "bar1": 16.0,
+    "end": 40.0
+   },
+   {
+    "name": "drop2",
+    "bars": 4,
+    "kind": "drop",
+    "start": 40.0,
+    "bar1": 21.0,
+    "end": 48.0
+   },
+   {
+    "name": "outro",
+    "bars": 2,
+    "kind": "outro",
+    "start": 48.0,
+    "bar1": 25.0,
+    "end": 52.0
+   }
+  ],
+  "bed": "music/arranged.m4a",
+  "bar": 2.0,
+  "end": 52.0,
+  "bars_total": 26.0
+ }
+}

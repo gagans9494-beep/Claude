@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-bgx="mosaic" data-layout="center" data-caps="none" data-tr="iris" data-fmt="9x16" data-style="reel" data-seed="1"><head><meta charset="utf-8"><title>Reel</title>
+<link rel="stylesheet" href="engine/bundle.css"><link rel="stylesheet" href="engine/base.css"><link rel="stylesheet" href="engine/ui-kit.css"><link rel="stylesheet" href="engine/reel-kit.css"><link rel="stylesheet" href="engine/brand.css">
+<style>
+/* Reel (styles.md type 10 "Shot grammar"): music-led, no voice, no captions. A new idea every 3-5 s on the bar; shots rotate
+   type card > turn > swap headline > product hero > half-written line > hero push > turn > proof > recap ring > sign-off > logo.
+   Timing from music.json: bar:N (2 s a bar at 120 BPM), sec:drop, or a beat id. Components: reel-kit.js / reel-kit.css (the
+   swap headline, half-written line, faint wall + stat cards, recap ring, sign-off, rk-turn / rk-light grounds) and the ui-kit
+   (assets/ui-kit/README.md). Every cursor coordinate is in px of the cursor's positioned parent (here the .ui-cam layer):
+   measure targets with render.mjs --eval. Mark a second idea inside a scene with <i data-shot="hero" data-shot-at="bar:N" hidden>.
+   Reel exemptions (house-style.md): snap camera on re-built UI, ambient chips, no captions, glow. Everything else holds: logo +
+   claim on frame 0, no cut text, margins, no blur, brand palette, no text jitter outside ambient chips.
+   ALL COPY BELOW IS SAMPLE: set brief "subject" and rewrite the hook, the claims, the heroes and the proof around it (THREAD);
+   the proof numbers must be real and sourced (cite them in beats.json _note), never quotes you cannot attribute. */
+.vcard .ink-sub{margin-top:28px;font:500 36px/1.25 var(--body);color:var(--text);text-align:center}
+.rk-chips{position:absolute;inset:0;pointer-events:none}
+.rk-chips .chip{position:absolute;font:600 26px/1 var(--body);letter-spacing:0;text-transform:none;padding:16px 26px}
+.r-mini{position:absolute;display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 26px;box-shadow:0 14px 40px color-mix(in srgb,var(--primary) 12%,transparent);font:600 24px/1.15 var(--body);color:var(--ink)}
+.r-mini .ic{font-size:30px;color:var(--primary)}
+.ui-graph .ui-node{padding:16px 18px}
+.rk-cards{flex-direction:column;gap:40px}.rk-stat{min-width:0;width:760px;padding:36px 44px}.rk-stat .v{font-size:132px}.rk-src{bottom:260px}
+</style></head><body>
+<div id="stage">
+<div id="stage">
+
+<section class="scene vcard i-sting" data-beats="open" data-ground="mosaic glow"><div class="logo" data-at="hook" data-fx="fade" data-dur="0.01"></div><div class="ttl" data-fit="2" data-fit-min="40" data-fit-grow="112" data-at="hook" data-fx="up">IELTS <em>₹499.</em> Start today.</div><div class="ink-sub" data-kt="open_0" data-ktd="0.6" data-kt-fx="ink" data-kt-step="0.5b">Full course. One price. Study from anywhere.</div></section>
+
+<section class="scene rk-light" data-beats="problem" data-tr="cut" data-shot="type" data-compose-ok data-sparse-ok>
+  <div class="kb"><h2 class="rk-head" data-kt="problem" data-ktd="0.05" data-kt-fx="ink" data-kt-step="0.3b">Expensive coaching <em>scares people off.</em></h2></div>
+  <div class="rk-chips">
+    <span class="chip" style="left:120px;top:420px" data-at="problem" data-d="0.2" data-fx="pop" data-ambient="drift" data-amp="8">Too costly?</span>
+    <span class="chip" style="right:250px;top:300px" data-at="problem" data-d="0.35" data-fx="pop" data-ambient="drift" data-amp="8">Not sure where to start?</span>
+    <span class="chip" style="left:560px;top:1280px" data-at="problem" data-d="0.5" data-fx="pop" data-ambient="drift" data-amp="8">Want a clear plan?</span>
+  </div>
+</section>
+
+<section class="scene rk-turn" data-beats="turn" data-shot="turn">
+  <div class="kb"><h2 class="rk-half" data-at="bar:4.3" data-land="bar:5" data-step="0.25b">What if it was <i class="rk-gap"></i><em>just ₹499?</em></h2></div>
+</section>
+
+<section class="scene rk-light" data-beats="claims" data-tr="cut" data-compose-ok data-sparse-ok>
+  <div class="kb"><div class="rk-swap"><div class="rk-l1" data-kt="claims" data-ktd="0.02" data-kt-fx="ink" data-kt-step="0.3b">One course covers</div>
+    <div class="rk-l2"><em data-swap="bar:6.25">Listening.</em><em data-swap="bar:7.15">Reading.</em><em data-swap="bar:8.05">Writing.</em><em data-swap="bar:8.95">Speaking.</em></div></div></div>
+  <div class="rk-chips">
+    <div class="r-mini" style="left:150px;top:160px" data-at="bar:6.2" data-fx="pop" data-ambient="drift" data-amp="7"><i class="ic" data-i="chat"></i>All 4 modules</div>
+    <div class="r-mini" style="right:150px;top:180px" data-at="bar:6.35" data-fx="pop" data-ambient="drift" data-amp="7"><i class="ic" data-i="spark"></i>Clear study plan</div>
+    <div class="r-mini" style="left:120px;bottom:430px" data-at="bar:6.5" data-fx="pop" data-ambient="drift" data-amp="7"><i class="ic" data-i="cert"></i>Practice tests<span class="ui-badge acc" data-at="bar:7.2" data-fx="pop">Included</span></div>
+    <div class="r-mini" style="right:120px;bottom:280px" data-at="bar:6.65" data-fx="pop" data-ambient="drift" data-amp="7"><i class="ic" data-i="team"></i>Study anywhere<span class="ui-badge acc" data-at="bar:8.9" data-fx="pop">Online</span></div>
+  </div>
+</section>
+
+<section class="scene rk-light" data-beats="show" data-tr="fade" data-trd="0.3" data-shot="type" data-compose-ok data-sparse-ok>
+  <div class="kb"><h2 class="rk-head" data-kt="show" data-ktd="0.05" data-kt-fx="ink" data-kt-step="0.3b">Four modules, <em>one plan.</em></h2></div>
+  <div class="rk-chips">
+    <div class="r-mini" style="left:110px;top:900px" data-at="show" data-d="0.2" data-fx="up"><i class="ic" data-i="spark"></i>Listening</div>
+    <div class="r-mini" style="left:110px;top:1040px" data-at="show" data-d="0.9" data-fx="up"><i class="ic" data-i="chat"></i>Speaking</div>
+    <div class="r-mini" style="left:110px;top:1180px" data-at="show" data-d="1.2" data-fx="up"><i class="ic" data-i="table"></i>Writing</div>
+    <div class="r-mini" style="left:110px;top:1320px" data-at="show" data-d="1.8" data-fx="up"><i class="ic" data-i="graph"></i>Reading</div>
+  </div>
+</section>
+
+
+<section class="scene rk-light" data-beats="change" data-tr="cut" data-shot="type" data-compose-ok data-sparse-ok>
+  <div class="rk-chips"><div class="r-mini" style="left:300px;top:1240px" data-at="bar:12.7" data-fx="pop" data-ambient="drift" data-amp="6"><i class="ic" data-i="chat"></i>Pause any time</div></div>
+  <div class="kb"><h2 class="rk-half" data-at="bar:12.05" data-land="bar:12.5" data-step="0.25b">Learn at <i class="rk-gap"></i>your <em class="rk-ul" data-fill="bar:13.2" data-dur="0.6">own pace.</em></h2></div>
+</section>
+
+<section class="scene rk-light" data-beats="detail" data-tr="cut" data-shot="type" data-compose-ok data-sparse-ok>
+  <div class="kb"><h2 class="rk-half" data-at="bar:14.2" data-land="bar:15" data-step="0.25b">Enrol. Practise. <i class="rk-gap"></i><em>Improve.</em></h2></div>
+</section>
+
+
+<section class="scene rk-light" data-beats="ask" data-tr="cut" data-shot="turn" data-compose-ok data-sparse-ok>
+  <div class="kb"><h2 class="rk-half" data-at="bar:16.05" data-land="bar:16.5" data-step="0.25b">Ready to <i class="rk-gap"></i><em>start?</em></h2></div>
+</section>
+
+<section class="scene rk-light" data-beats="proof" data-tr="fade" data-trd="0.3" data-compose-ok data-early-ok>
+  <div class="rk-wall" data-cols="7"></div>
+  <div class="rk-cards">
+    <div class="rk-stat" data-at="bar:17.6" data-shot="proof" data-on="bar:19.75"><span class="v" data-v="499"></span><span class="lb">rupees, full course</span></div>
+    <div class="rk-stat" data-at="bar:19" data-shot="proof" data-on="bar:20.25"><span class="v" data-v="4"></span><span class="lb">modules covered</span></div>
+    <div class="rk-stat" data-at="bar:19.4" data-shot="proof" data-on="bar:20.0"><span class="v" data-v="1"></span><span class="lb">course, all four modules</span></div>
+  </div>
+  <div class="rk-src" data-at="bar:19.6" data-fx="fade">Price as listed for this offer</div>
+</section>
+
+<section class="scene rk-light" data-beats="recap" data-tr="cut" data-shot="recap" data-compose-ok>
+  <div class="rk-ring" data-at="recap" data-step="0.5b"><div class="rk-hub"><div class="logo"></div></div>
+    <div class="rk-node" data-i="chat" data-on="bar:22.2">Speaking</div><div class="rk-node" data-i="spark" data-on="bar:22.38">Listening</div>
+    <div class="rk-node" data-i="cert" data-on="bar:22.56">Mock tests</div><div class="rk-node" data-i="graph" data-on="bar:22.74">Reading</div>
+    <div class="rk-node" data-i="table" data-on="bar:22.92">Writing</div><div class="rk-node" data-i="team" data-on="bar:23.1">₹499</div></div>
+</section>
+
+<section class="scene rk-light" data-beats="signoff" data-tr="fade" data-trd="0.3" data-shot="signoff" data-compose-ok data-sparse-ok>
+  <div class="kb"><div class="rk-signoff" data-at="signoff" data-step="0.25b"><div class="rk-so">Your IELTS score starts <em>here.</em></div><i class="rk-heart focal"></i></div></div>
+</section>
+
+<section class="scene vcard o-wordmark light wm-split" data-beats="close" data-tr="cut" data-ground="mosaic"><div class="logo" data-at="close_0" data-fx="spring"></div><div class="tag" data-at="close_0">IELTS course · ₹499</div><div class="url" data-at="close_0">Enroll now</div></section>
+
+<div id="cap"></div>
+</div>
+<script src="engine/engine.js"></script><script src="engine/character.js"></script><script src="engine/reel-kit.js"></script>
+</body></html>

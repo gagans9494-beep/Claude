@@ -1,0 +1,91 @@
+{
+  "schema": "video-creation-skills.brand/1",
+  "name": "IELTSWITHSACH",
+  "slug": "ieltswithsach",
+  "website": "",
+  "tagline": "Crack IELTS with clarity",
+  "cta": "IELTS course just \u20b9499 \u2014 Enroll now",
+  "colors": {
+    "ink": "#15171C",
+    "primary": "#0F766E",
+    "secondary": "#5EEAD4",
+    "highlight": "#E2540A",
+    "positive": "#15803D",
+    "background": "#F6F7F9",
+    "paper": "#FFFFFF",
+    "frame": "#08403B",
+    "muted": "#5D6578",
+    "text": "#30343F",
+    "line": "#E1E4EA"
+  },
+  "gradient": "linear-gradient(135deg,#0F766E 0%,#5EEAD4 100%)",
+  "fonts": {
+    "display": {
+      "family": "Funnel Display",
+      "file": "fonts/display.ttf",
+      "weights": "300 800",
+      "google": "Funnel Display"
+    },
+    "body": {
+      "family": "Mulish",
+      "file": "fonts/body.ttf",
+      "weights": "200 1000",
+      "google": "Mulish"
+    },
+    "mono": {
+      "family": "DM Mono",
+      "file": "fonts/mono.ttf",
+      "weights": "400 500",
+      "google": "DM Mono"
+    }
+  },
+  "logo": {
+    "color": "",
+    "inverse": "",
+    "mark": ""
+  },
+  "voice": {
+    "tone": [
+      "clear",
+      "encouraging",
+      "confident",
+      "practical"
+    ],
+    "person": "we / you",
+    "reading_level": "plain, grade 8",
+    "do": [
+      "show the price and what the student gets",
+      "use short sentences",
+      "speak to one student directly"
+    ],
+    "dont": [
+      "promise a specific band score",
+      "use fear or pressure",
+      "hype with 'guaranteed'"
+    ],
+    "banned": {
+      "guaranteed": "designed to help you improve",
+      "100%": "proven method"
+    },
+    "soft": {},
+    "pronunciations": {},
+    "product_terms": [
+      "IELTS",
+      "IELTSWITHSACH"
+    ]
+  },
+  "audio": {
+    "music_mood": "bright-pluck",
+    "voice_hint": ""
+  },
+  "character": null,
+  "sources": [
+    {
+      "kind": "user",
+      "ref": "chat",
+      "used_for": "name, offer (IELTS course \u20b9499), audience, CTA"
+    }
+  ],
+  "updated": "2026-12-30",
+  "kit": "/home/user/Claude/brand-kit"
+}

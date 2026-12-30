@@ -1,0 +1,117 @@
+{
+ "_note": "IELTS course ad (IELTSWITHSACH, ₹499). Copy is ours; no invented results or band-score promises. Proof scene shows price and module count only.",
+ "_source": "Course modules are the four IELTS test components; UI is synthetic, not a real product screen.",
+ "voice": false,
+ "_runtime": "0:52 (26 bars at 120 BPM)",
+ "beats": [
+  {
+   "id": "open",
+   "bars": 2,
+   "q": "What is this offer?",
+   "value": "IELTS course at ₹499",
+   "next": "Who is it for",
+   "shot": "type card / hook: intro card, logo + claim on frame 0, a line inks in",
+   "lines": [],
+   "sub": "Full IELTS course. Just ₹499."
+  },
+  {
+   "id": "problem",
+   "bars": 1.25,
+   "q": "Why hold back?",
+   "value": "Coaching feels expensive",
+   "next": "The turn",
+   "shot": "type card: set-up headline, question chips drift around it (ambient)",
+   "lines": []
+  },
+  {
+   "id": "turn",
+   "bars": 1.75,
+   "q": "What if it were cheap?",
+   "value": "Just ₹499",
+   "next": "The modules",
+   "shot": "turn: primary ground, a half-written line; its last word lands on the drop (bar 5)",
+   "lines": []
+  },
+  {
+   "id": "claims",
+   "bars": 4,
+   "q": "What is inside?",
+   "value": "Four IELTS modules",
+   "next": "See it",
+   "shot": "type card: swap headline, line 2 cycles a payoff every 2 bars; floating UI cards light with each",
+   "lines": []
+  },
+  {
+   "id": "show",
+   "bars": 2,
+   "q": "How does it look?",
+   "value": "The course, laid out",
+   "next": "Details",
+   "shot": "product hero: re-built UI full-frame, the cursor in use",
+   "lines": []
+  },
+  {
+   "id": "change",
+   "bars": 2,
+   "q": "And the pace?",
+   "value": "Learn at your own pace",
+   "next": "The path",
+   "shot": "type card: half-written line, pause, land on the beat",
+   "lines": []
+  },
+  {
+   "id": "detail",
+   "bars": 2,
+   "q": "What is the path?",
+   "value": "Enrol, learn, practise, improve",
+   "next": "Ready?",
+   "shot": "product hero: a snap push into the control in use (shot 2 of the scene)",
+   "lines": []
+  },
+  {
+   "id": "ask",
+   "bars": 1.5,
+   "q": "Are you ready?",
+   "value": "Start now",
+   "next": "The numbers",
+   "shot": "turn: light, half-written question on the breakdown",
+   "lines": []
+  },
+  {
+   "id": "proof",
+   "bars": 3.5,
+   "q": "What do I get?",
+   "value": "Price and modules",
+   "next": "Recap",
+   "shot": "proof: count-up cards on the dimmed (never blurred) wall; real, sourced numbers only",
+   "lines": []
+  },
+  {
+   "id": "recap",
+   "bars": 2.5,
+   "q": "What do I remember?",
+   "value": "Four modules, one price",
+   "next": "Sign-off",
+   "shot": "recap: ring, logo centre, 6 chips, icons orbit",
+   "lines": []
+  },
+  {
+   "id": "signoff",
+   "bars": 1.5,
+   "q": "Is it for me?",
+   "value": "Your IELTS score starts here",
+   "next": "The logo",
+   "shot": "sign-off: one or two lines + a heart",
+   "lines": []
+  },
+  {
+   "id": "close",
+   "bars": 2,
+   "q": "Where do I go?",
+   "value": "Enroll now",
+   "next": "Ends",
+   "shot": "logo: wordmark on the final hit",
+   "lines": []
+  }
+ ]
+}

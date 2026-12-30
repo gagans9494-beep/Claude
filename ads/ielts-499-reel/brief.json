@@ -1,0 +1,51 @@
+{
+ "type": "reel",
+ "request": "9:16 Instagram Reel ad for IELTSWITHSACH IELTS course at ₹499",
+ "audience": "practitioner",
+ "tone": "fast, one claim, mute-proof",
+ "humour": "light",
+ "length_s": 28,
+ "aspect": "9x16",
+ "platform": "reels",
+ "source": null,
+ "external": true,
+ "title": "IELTS *₹499*. Start today.",
+ "kicker": "",
+ "cta": "IELTS course just ₹499 — Enroll now",
+ "hook_stake": "₹499",
+ "seed": 1,
+ "variant": {
+  "intro": "sting",
+  "outro": "wordmark",
+  "tr": "iris",
+  "bgx": "mosaic",
+  "layout": "center",
+  "theme": "light",
+  "caps": "none",
+  "music": "bright-pluck",
+  "voice": "af_heart",
+  "eleven_preset": "none",
+  "wpm": 0,
+  "tts_speed": 1.0,
+  "gap": 0,
+  "pause": 0,
+  "wm": "split"
+ },
+ "inferred": [
+  "type",
+  "aspect",
+  "platform"
+ ],
+ "assumed": [
+  "audience",
+  "humour",
+  "length_s",
+  "source"
+ ],
+ "type_from": "asked",
+ "engine": "stage",
+ "slug": "ielts-499-reel",
+ "subject": "the ₹499 full IELTS course",
+ "voice": false,
+ "hold": 1.2
+}
