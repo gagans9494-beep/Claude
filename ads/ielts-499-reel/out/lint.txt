@@ -1,0 +1,7 @@
+NOTE FOCAL turn: text only; a restrained visual may help (a calm statement is fine)
+NOTE FOCAL detail: text only; a restrained visual may help (a calm statement is fine)
+NOTE FOCAL ask: text only; a restrained visual may help (a calm statement is fine)
+NOTE FOCAL proof: text only; a restrained visual may help (a calm statement is fine)
+NOTE RHYTHM shots 8-10 are all "type": rotate type card / product hero / proof / turn
+NOTE RHYTHM shots 12-14 are all "proof": rotate type card / product hero / proof / turn
+NOTE RHYTHM 17 shots in 52.0 s = 19.6/min (target >= 12/min; the launch reel reference ~13/min), longest 5.0s, primary ground 8% of the runtime

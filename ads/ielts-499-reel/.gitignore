@@ -7,3 +7,5 @@ clips_kokoro/
 clips/durations.json
 tts_script.json
 .story.log
+out/ielts-499-reel.mp4
+out/.stills.log

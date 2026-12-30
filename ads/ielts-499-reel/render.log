@@ -1,0 +1,18 @@
+voice: none (voice-free build: beats timed by the beat map)
+/home/user/Claude/ads/ielts-499-reel total 52.0 (voice-free)
+refs: clean
+brand: brief: cta: em/en dash (brand: none)
+story: THREAD (reel, warning) the hook (title "IELTS *₹499*. Start today.", first beat, first scene) never names the subject "the ₹499 full IELTS course": open on the example the product scenes show, not a different one (a revenue hook over a CSAT demo)
+story: THREAD (reel, warning) no beat or scene after the hook names the subject "the ₹499 full IELTS course": the product and proof must show that same example
+story: 12 beats, 2 warning(s), 0 spoken-line problem(s)
+NOTE FOCAL turn: text only; a restrained visual may help (a calm statement is fine)
+NOTE FOCAL detail: text only; a restrained visual may help (a calm statement is fine)
+NOTE FOCAL +2 more (4 total; scenes: turn detail ask proof): full list in out/lint.txt
+NOTE RHYTHM shots 8-10 are all "type": rotate type card / product hero / proof / turn
+NOTE RHYTHM shots 12-14 are all "proof": rotate type card / product hero / proof / turn
+NOTE RHYTHM 17 shots in 52.0 s = 19.6/min (target >= 12/min; the launch reel reference ~13/min), longest 5.0s, primary ground 8% of the runtime
+lint: clean (notes only)
+done 9x16
+muxed (no voice) /home/user/Claude/ads/ielts-499-reel/out/ielts-499-reel.mp4 52.0
+level: -18.4 LUFS / -1.1 dBTP -> gain +2.9 dB + true-peak limiter at -3.0 dBFS (peaks reduced up to ~4.3 dB)
+music: arranged (120 BPM: intro 0.0s, build 4.0s, drop 8.0s, breakdown 30.0s, drop2 40.0s, outro 48.0s) as the only soundtrack of ielts-499-reel.mp4 (no voice, mix at -16 LUFS)
